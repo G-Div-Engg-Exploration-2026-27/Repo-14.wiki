@@ -48,7 +48,8 @@
 
 
 # Final Model
-<img width="1500" height="800" alt="Screenshot 2026-11-25 220811" src="https://github.com/user-attachments/assets/c36b1aff-fb1b-4504-a428-6c32a81404a2" />
+<img width="1500" height="800" alt="Screenshot 2026-11-25 220811" src="https://github.com/user-attachments/assets/c36b1aff-fb1b-4504-a428-6c32a81404a2" />|<img width="1204" height="1055" alt="WhatsApp Image 2026-11-27 at 00 11 04" src="https://github.com/user-attachments/assets/dfc73d93-0057-417c-85d0-c3bd2280f4a4" />|
+
 
 # 6.3 circuit diagram
 <img width="721" height="588" alt="Screenshot 2026-11-25 221329" src="https://github.com/user-attachments/assets/e1edbd1d-ed11-4e8b-87fb-07ad3860f4ff" />
