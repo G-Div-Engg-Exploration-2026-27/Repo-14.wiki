@@ -47,22 +47,22 @@
 # 6.5 Bill of materials(BOM)
 
 
-| Sl. No. | Part Name | Specifications | Quantity |
-|:---:|---|---|:---:|
-| 1 | Arduino Uno R3 | Operating voltage: 5V, Clock speed: 16 MHz, Digital I/O: 14 | 1 |
-| 2 | DC Geared Motor | 6–12V, Suitable RPM and torque for tracked movement | 2 |
-| 3 | Motor Driver (L298N) | Dual H-Bridge motor driver for controlling two DC motors | 1 |
-| 4 | MG996R Servo Motor (Neck) | Metal gear, 4.8–7.2V, approximately 180° rotation | 1 |
-| 5 | SG90 Micro Servo Motor (Head) | 9g, 4.8–6V, approximately 180° rotation | 1 |
-| 6 | Ultrasonic Sensor (HC-SR04) | Operating voltage: 5V, Detection range: 2–400 cm | 1 |
-| 7 | Buzzer | 5V active buzzer for sound alerts | 1 |
-| 8 | Battery Pack | 7.4V rechargeable battery pack | 1 |
-| 9 | Voltage Regulator | Regulated 5–6V supply for servo motors | 1 |
+| Sl. No. | Part Name | Specifications | Quantity |PRICE|
+|:---:|---|---|:---:|--|
+| 1 | Arduino Uno R3 | Operating voltage: 5V, Clock speed: 16 MHz, Digital I/O: 14 | 1 | 400-500 |
+| 2 | DC Geared Motor | 6–12V, Suitable RPM and torque for tracked movement | 2 | 200*2 |
+| 3 | Motor Driver (L298N) | Dual H-Bridge motor driver for controlling two DC motors | 1 | 100-200 |
+| 4 | MG996R Servo Motor (Neck) | Metal gear, 4.8–7.2V, approximately 180° rotation | 1 | 250-300|
+| 5 | SG90 Micro Servo Motor (Head) | 9g, 4.8–6V, approximately 180° rotation | 1 | 120 * 2|
+| 6 | Ultrasonic Sensor (HC-SR04) | Operating voltage: 5V, Detection range: 2–400 cm | 1 | 100 |
+| 7 | Buzzer | 5V active buzzer for sound alerts | 1 | 50 |
+| 8 | Battery Pack | 7.4V rechargeable battery pack | 1 |60*2 |
+| 9 | Voltage Regulator | Regulated 5–6V supply for servo motors | 1 | 20 |
 | 10 | Robot Chassis | Base frame for mounting motors and electronic components | 1 |
-| 11 | Rubber Track Belt | Tracks for robot movement | 2 |
-| 12 | Drive Sprocket | Transfers motor rotation to the track system | 2 |
-| 13 | Idler Wheels | Supports and guides the rubber tracks | 4 |
-| 14 | Connecting Rod | Transfers servo motion to the neck mechanism | 1 |
+| 11 | Rubber Track Belt | Tracks for robot movement | 2 | 50*2 |
+| 12 | Drive Sprocket | Transfers motor rotation to the track system | 2 |100|
+| 13 | Idler Wheels | Supports and guides the rubber tracks | 4 |100|
+| 14 | Connecting Rod | Transfers servo motion to the neck mechanism | 1 ||
 | 15 | Jumper Wires | Male-to-male and male-to-female connecting wires | 1 Set |
 | 16 | Breadboard | For circuit connections and prototyping | 1 |
 | 17 | Power Switch | ON/OFF control for the robot | 1 |
